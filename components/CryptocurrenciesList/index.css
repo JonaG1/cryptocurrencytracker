@@ -1,0 +1,40 @@
+h1 {
+  color: #00e7ff;
+  text-align: center;
+}
+
+li {
+  color: #00e7ff;
+  list-style: none;
+}
+
+.table_header {
+  background-color: #092e33;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 50px;
+}
+
+.table_container {
+  border-color: #00e7ff;
+  border-style: solid;
+}
+
+.currency_item {
+  color: #ffff;
+  display: flex;
+  justify-content: space-around;
+  margin-top: 3px;
+}
+
+.currency_image {
+  height: 30px;
+  margin: 5px;
+}
+
+p {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

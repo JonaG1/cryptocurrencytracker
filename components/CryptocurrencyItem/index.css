@@ -1,0 +1,22 @@
+.currency_item {
+  color: #ffff;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-top: 3px;
+}
+
+.currency_image {
+  height: 30px;
+}
+
+.money {
+  color: #ffff;
+  text-align: center;
+}
+
+.loader_container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
